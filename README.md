@@ -1,0 +1,10 @@
+# @sunbrook/webhook-kit
+
+Signature verification and replay-window guards for Sunbrook partner event webhooks.
+
+## Usage
+
+```ts
+import { verifySignature } from "@sunbrook/webhook-kit";
+const ok = verifySignature(rawBody, headerSig, signingKey, timestampSec);
+```
