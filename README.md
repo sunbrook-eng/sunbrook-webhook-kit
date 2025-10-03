@@ -8,3 +8,5 @@ Signature verification and replay-window guards for Sunbrook partner event webho
 import { verifySignature } from "@sunbrook/webhook-kit";
 const ok = verifySignature(rawBody, headerSig, signingKey, timestampSec);
 ```
+
+<!-- community docs note by tomas-zielinski: clarified quickstart setup -->
