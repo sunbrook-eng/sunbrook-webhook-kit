@@ -10,3 +10,7 @@ const ok = verifySignature(rawBody, headerSig, signingKey, timestampSec);
 ```
 
 <!-- community docs note by tomas-zielinski: clarified quickstart setup -->
+
+## Community Notes
+
+See `CONTRIBUTING` guidelines in issues before opening large changes.
