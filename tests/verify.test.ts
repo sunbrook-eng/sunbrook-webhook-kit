@@ -8,3 +8,4 @@ describe("verifySignature", () => {
     expect(verifySignature(body, sig, "test_key_v1", 1700000100, 300, 1700000150)).toBe(true);
   });
 });
+// test coverage case #1: verifies deterministic header parsing
