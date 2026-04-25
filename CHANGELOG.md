@@ -6,3 +6,4 @@
 
 ## v0.9.0
 - Release preparation for `sunbrook-webhook-kit` `v0.9.0` (fast-forward release cut).
+- Follow-up hardening for change #5 after review feedback.
