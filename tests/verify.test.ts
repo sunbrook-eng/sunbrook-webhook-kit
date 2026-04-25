@@ -9,3 +9,4 @@ describe("verifySignature", () => {
   });
 });
 // test coverage case #1: verifies deterministic header parsing
+// test coverage case #5: verifies deterministic header parsing
