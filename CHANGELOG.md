@@ -10,3 +10,6 @@
 
 ## v1.0.0
 - Release preparation for `sunbrook-webhook-kit` `v1.0.0` (fast-forward release cut).
+
+## v1.1.0
+- `toPartnerDelivery()`: shared partner shape for webhook delivery records.
