@@ -1,9 +1,12 @@
 {
   "name": "@sunbrook/webhook-kit",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "HMAC-SHA256 verification and replay protection helpers for Sunbrook partner webhooks",
   "type": "module",
-  "exports": "./dist/verify.js",
+  "exports": {
+    ".": "./dist/verify.js",
+    "./delivery": "./dist/delivery.js"
+  },
   "scripts": {
     "build": "tsc --noEmit",
     "test": "vitest run",
