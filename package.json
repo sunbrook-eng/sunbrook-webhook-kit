@@ -13,7 +13,7 @@
     "lint": "eslint src tests"
   },
   "dependencies": {
-    "lru-cache": "^10.4.3"
+    "lru-cache": "^11.5.4"
   },
   "devDependencies": {
     "typescript": "^5.5.4",
